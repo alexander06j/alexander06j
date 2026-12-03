@@ -1,66 +1,46 @@
-# 🧑‍💻 Jostin Alexander Matamoros.
+# Jostin Alexander Matamoros
 
-### 🎓 Estudiante de Ingeniería de Software (6to nivel de 8vo)  
-💡 Objetivo: Convertirme en **Java Backend Developer** especializado en el ecosistema Spring.
-
----
-
-## 📝 Resumen Personal
-Soy un estudiante de Ingeniería de Software apasionado por el desarrollo backend en Java. Me interesa construir aplicaciones seguras y escalables utilizando **Spring Boot, Spring Cloud y Spring Security**, tecnologías en las que ya cuento con certificaciones. Además, complemento mi perfil con conocimientos en **Docker, MySQL, Git/GitHub** y nociones de frontend con **HTML, CSS y TypeScript**.  
-Mi meta es crecer profesionalmente en proyectos de **microservicios, cloud computing y programación con spring framework**, aportando soluciones eficientes y bien estructuradas, aportando al trabajo en equipo.
+**Estudiante de Ingeniería de Software (6to nivel)** | **Enfoque en Desarrollo Backend con Java y Spring**
 
 ---
 
-## 🛠️ Habilidades Técnicas
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+## Perfil Profesional
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Estudiante de Ingeniería de Software enfocado en el diseño y desarrollo de aplicaciones backend seguras, mantenibles y escalables con Java. Cuento con certificaciones en **Spring Boot, Spring Cloud y Spring Security**, además de experiencia práctica con bases de datos relacionales, contenedores y control de versiones.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-- **Java** y **Maven**  
-- **Spring Boot** (APIs REST)  
-- **Spring Cloud** (Microservicios)  
-- **Spring Security** (JWT, OAuth2)  
-- **MySQL**  
-- **Git & GitHub**  
-- **Docker**  
-- Complemento: **HTML, CSS, TypeScript**
+Mi objetivo profesional es integrarme a equipos de desarrollo en proyectos de **arquitectura de microservicios y cloud computing**, aportando código limpio, buenas prácticas y soluciones orientadas a resultados.
 
 ---
 
-## 📊 Estadísticas de GitHub
-![GitHub Stats](https://ghstats.dev/api/card?username=alexander06j )  
+## Stack Tecnológico
 
-![Top Languages](https://ghstats.dev/api/langs?username=alexander06j)
-
----
-
-## 🌐 Contacto
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexander050601@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jostin-matamoros-aguilar-76b084324)
-<!--[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://alexander06j.github.io/portfolio) -->
+| Categoría | Tecnologías | Enfoque |
+| :--- | :--- | :--- |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) | APIs REST, Microservicios, JWT, OAuth2 |
+| **Bases de Datos** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | Modelado relacional y consultas SQL |
+| **DevOps y Herramientas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) | Contenerización y control de versiones |
+| **Frontend (Complemento)** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Maquetación e integración web básica |
 
 ---
 
-<!--
-## 🚀 Próximos pasos
-- Publicar proyectos académicos o personales en repositorios públicos.  
-- Crear un **portafolio web** sencillo (ej. con HTML/CSS o React) y enlazarlo aquí.  
-- Usar **readme.so** para añadir secciones visuales (badges, íconos, timeline).  
-- Mantener actualizado tu perfil con nuevos certificados y proyectos.
+## Proyectos Destacados
 
--->
+* **[SistemaGestorVentas](https://github.com/alexander06j/SistemaGestorVentas)** — Sistema de control de ventas para supermercado desarrollado con Java y Spring Boot.
+* **[ProyectoBazar](https://github.com/alexander06j/ProyectoBazar)** — Aplicación backend en Java orientada a la gestión comercial.
+* **[fundacion-web-pag](https://github.com/alexander06j/fundacion-web-pag)** — Desarrollo web creado para una fundación en Piñas, El Oro.
+
+---
+
+## Actividad en GitHub
+
+<p align="left">
+  <img src="https://ghstats.dev/api/card?username=alexander06j" alt="Estadísticas de GitHub" height="165" />
+  <img src="https://ghstats.dev/api/langs?username=alexander06j" alt="Lenguajes más utilizados" height="165" />
+</p>
+
+---
+
+## Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jostin-matamoros-aguilar-76b084324)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alexander050601@gmail.com)
