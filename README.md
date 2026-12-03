@@ -34,8 +34,8 @@ Mi objetivo profesional es integrarme a equipos de desarrollo en proyectos de **
 ## Actividad en GitHub
 
 <p align="left">
-  <img src="https://ghstats.dev/api/card?username=alexander06j" alt="Estadísticas de GitHub" height="165" />
-  <img src="https://ghstats.dev/api/langs?username=alexander06j" alt="Lenguajes más utilizados" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=alexander06j&show_icons=true&theme=transparent&hide_border=true" alt="Estadísticas de GitHub" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexander06j&layout=compact&theme=transparent&hide_border=true" alt="Lenguajes más utilizados" height="165" />
 </p>
 
 ---
